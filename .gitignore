@@ -1,0 +1,62 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+**/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Keep the packaged handover APK in deliverables/ unless excluded
+!deliverables/HC05-HealthWorker-Companion.apk
+
+# Keep Gradle wrapper jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local environment & IDE files
+local.properties
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded voice engine and models (tools/get_voice_models.py)
+/models/
+
+# Hackathon dataset, models, secrets and local environments (never commit or ship these)
+/h5_data/
+/data/
+/models/
+.env
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+core/h5-engine/src/test/resources/h5/golden_answers_full.json
+/dist/
+
+# local ANM hub PostgreSQL (binaries and data)
+tools/pgsql/
+tools/pgdata/
+tools/pg_dl/
+
+# Not published
+*.md
+*.zip
+*.log
+hs_err_pid*
+replay_pid*
+.kotlin/
+__pycache__/
+*.pyc
+!backend/.env.example
+!README.md
